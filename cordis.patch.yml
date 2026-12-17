@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-deserialize-guard
+      name: "dsh-deserialize-guard"
